@@ -5,6 +5,9 @@ when something goes wrong and find it easy to change years later.
 
 - [Engineering principles](PRINCIPLES.md) — what we value in a product
   and in the code behind it.
+- [From first visit to uninstall](experiences/installed-software.md) — how
+  to guide users through installation, updates, recovery and removal, and
+  give contributors a clear way into the code.
 - [Command-line experiences](experiences/cli.md) — how to help someone
   get started, make a decision and pick up after an interruption.
 
