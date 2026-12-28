@@ -42,7 +42,7 @@ write a test that would catch a regression.
 ## Be consistently excellent
 
 Let people carry what they learned in one product into the next. If
-“preview” means they can look around without changing anything, honor
+"preview" means they can look around without changing anything, honor
 that expectation wherever the word appears. Leave room for each platform's
 conventions and each project's existing commitments.
 

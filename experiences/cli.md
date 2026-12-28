@@ -26,6 +26,7 @@ possible summary using fictional data.
 compute · Partial inspection
 12 containers seen
 Credentials and journals unchecked
+Check journals directly on compute.
 
 Review remote findings
   stacksmith doctor operator@compute

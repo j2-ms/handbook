@@ -21,3 +21,5 @@ and the tests that protect them.
 
 When you discover a better way, bring back an example. Tell us where
 someone got stuck, what you changed and how you know it helped.
+When revisiting an example, follow its links and check that the project's
+current guidance still supports the advice.
