@@ -100,4 +100,5 @@ the middle of a command. Watching someone use the tool tells you whether
 they knew which command to copy.
 
 [See a first-use trial](https://github.com/j2-ms/buzz-server/blob/main/docs/first-run-trial.md)
+· [From first visit to uninstall](installed-software.md)
 · [Engineering principles](../PRINCIPLES.md)
