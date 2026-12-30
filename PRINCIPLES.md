@@ -1,8 +1,24 @@
 # Engineering principles
 
-**Build software worth caring about.** Think of the person trying it for
-the first time, the person relying on it when a connection drops and the
-person who will change it next year. Often they are the same person.
+Our software must be **secure, convenient and delightful for users**.
+Apply all three to every engineering decision. If any one falls short,
+the work isn't done.
+
+As you plan, build and review a change, ask what it protects, what work
+it saves people and what they'll be glad you thought of.
+
+Consider a background import that stops halfway. Before it resumes,
+check that the person still has permission to import the data. Skip the
+rows already imported. Take the person straight to any rows they need
+to fix.
+
+## Use plain language
+
+Our software products follow
+[ISO 24495-1:2023, *Plain language — Part 1: Governing principles and guidelines*](https://www.iso.org/standard/78907.html).
+This applies to labels, prompts, error messages, command help and
+documentation. Start with what matters to the reader. Check that they
+can find what they need, understand it and use it to complete the task.
 
 ## Respect people's time
 
@@ -14,9 +30,11 @@ needs to act.
 ## Delight through thoughtfulness
 
 Notice where people stop to copy a value, switch windows or repeat an
-answer. Let someone fix a misspelled project name without losing the
-description they just wrote. Give the same care to the experience with a
-keyboard, a screen reader or a small display.
+answer. Even with perfect instructions, would they still need to do it?
+Let the software carry forward what it already knows. Someone fixing a
+misspelled project name should keep the description they just wrote.
+Give the same care to the experience with a keyboard, a screen reader or
+a small display.
 
 ## Make the safe path easy
 
@@ -24,6 +42,37 @@ Ask for the least access the task needs. Protect private data by default,
 including in diagnostics. Before a consequential change, make the target,
 impact and recovery options clear. Say when a change is irreversible. If
 the target or impact changes after review, ask for a fresh decision.
+
+Enforce safeguards where the change happens. Test that the service
+refuses a direct request from someone without permission and leaves
+the protected data untouched.
+
+## Apply all three to a confirmation
+
+A writer can undo an edit to a heading, so let them keep writing.
+In this editor, deleting a draft is permanent. Ask first.
+
+> **Delete the draft of "Getting started"?**
+>
+> The published page will stay online. You can't recover this draft.
+>
+> **Keep editing** · **Delete draft**
+
+- **Secure.** Give **Keep editing** initial focus. Closing the dialog
+  keeps the draft. Delete only the version the writer reviewed and only
+  if they still have permission.
+- **Convenient.** Let the writer decide right there. The editor can send
+  the draft ID and version without asking the writer to copy them.
+- **Delightful.** If the writer keeps editing, restore the cursor and
+  selection exactly where they were. After deletion, offer a link to
+  the published page.
+
+Before the writer chooses, can they tell what they'll lose, what will
+stay online and whether they can get the draft back?
+
+While the dialog is open, save an edit in a second window. Choose
+**Delete draft** in the first. The new version must survive. Show what
+changed and let the writer decide again.
 
 ## Earn trust through honesty
 

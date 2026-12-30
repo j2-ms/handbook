@@ -1,10 +1,14 @@
 # j2-ms engineering handbook
 
-We want people to enjoy the first five minutes with our software, trust it
-when something goes wrong and find it easy to change years later.
+Our software must be **secure, convenient and delightful for users**.
+All three guide every engineering decision. Think of the person trying
+the product for the first time, the person relying on it when a connection
+drops and the person who will change it next year. Often they are the
+same person.
 
-- [Engineering principles](PRINCIPLES.md) — what we value in a product
-  and in the code behind it.
+- [Engineering principles](PRINCIPLES.md) — how we apply all three, from
+  [plain language](PRINCIPLES.md#use-plain-language) to the checks behind
+  a [confirmation dialog](PRINCIPLES.md#apply-all-three-to-a-confirmation).
 - [From first visit to uninstall](experiences/installed-software.md) — how
   to guide users through installation, updates, recovery and removal, and
   give contributors a clear way into the code.
@@ -13,14 +17,19 @@ when something goes wrong and find it easy to change years later.
 
 ## How to use this handbook
 
-**What will be easier for the next person who does this?** Try that
-question when designing a feature or reviewing a change. A few lines of
-terminal output or a small test can make the answer concrete.
+Before you build, sketch the moment someone might hesitate. Could the
+software do that step for them? If the decision belongs to them, what
+do they need to know? What must the software enforce even if someone
+skips the interface?
 
-Use the guidance that fits the work. A project can link to a relevant page
-from its contributor guide or agent instructions. Keep specific guarantees,
-such as access restrictions and compatibility promises, with the project
-and the tests that protect them.
+As you implement and review the change, walk through the task, including
+a mistake or an interruption. Show how the result meets all three
+requirements, even when no example here fits. A few lines of terminal
+output or a test of a refused request can make the answer concrete.
+
+Projects can link here from contributor guides or agent instructions.
+Keep specific guarantees, such as access restrictions and compatibility
+promises, with the project and the tests that protect them.
 
 When you discover a better way, bring back an example. Tell us where
 someone got stuck, what you changed and how you know it helped.
