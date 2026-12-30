@@ -14,6 +14,28 @@ check that the person still has permission to import the data. Skip the
 rows already imported. Take the person straight to any rows they need
 to fix.
 
+## Design the conversation before you code
+
+Sketch what someone sees and does from the moment they start to the
+first useful result. Include one mistake and a return after an
+interruption. A few lines of dialogue or a rough screen can be enough.
+
+- What did the person come here to do? How will they know they're done?
+- What can the software find out, remember or do for them?
+- Which decisions belong to them? Can they see the consequences and
+  decline before anything changes?
+- If they stop here, what will they find when they come back?
+
+For example, someone sharing a document chooses a colleague by name.
+The software looks up the account. If two people share that name, show
+what distinguishes them before granting access. After a lost connection,
+show who has access now before offering to send another invitation.
+
+Review the sketch while the design is easy to change. Then compare it
+with the actual experience. Where did the person have to look something
+up, repeat a decision or guess? What would they have done without the
+product, and was the extra effort worth it?
+
 ## Use plain language
 
 Our software products must follow
