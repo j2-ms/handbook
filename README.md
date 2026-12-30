@@ -17,10 +17,9 @@ same person.
 
 ## How to use this handbook
 
-Before you build, sketch the moment someone might hesitate. Could the
-software do that step for them? If the decision belongs to them, what
-do they need to know? What must the software enforce even if someone
-skips the interface?
+[Design the conversation before you code](PRINCIPLES.md#design-the-conversation-before-you-code).
+Sketch the moment someone might hesitate. Could the step disappear?
+What must the software enforce even if someone skips the interface?
 
 As you implement and review the change, walk through the task, including
 a mistake or an interruption. Show how the result meets all three

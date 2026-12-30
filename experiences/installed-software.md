@@ -52,6 +52,23 @@ they act again. [Stacksmith's rollback guide](https://github.com/j2-ms/stacksmit
 shows how to check the active executable and the operation journal before
 restoring a saved copy.
 
+## Try a release candidate through the usual updater
+
+Keep ordinary updates on stable releases. When a project offers an early
+trial, let someone opt in to one verified candidate on one installation.
+They shouldn't need a separate install, a custom build or a second host.
+Show the exact version, the effects on running services and stored data,
+and how the next ordinary update will work.
+
+Test the way back before offering the trial. It must work even if the new
+program won't start. If the old version can't read the new data, restoring
+just the executable won't help. Don't offer an in-place trial without a
+safe recovery path.
+
+Decide separately whether to promote the candidate to stable. Publish the
+same files you tested. If they change, give the new candidate its own
+version and test it again.
+
 ## Make it easy to leave
 
 Before removal, show what depends on this installation, what will stop and
@@ -65,6 +82,12 @@ those instructions available after the software is gone. For example,
 [Buzz Server's uninstall guide](https://github.com/j2-ms/buzz-server/blob/main/docs/releases.md#uninstall-the-cli)
 explains which agents block removal and which keys and settings remain.
 
+On reinstall, look for existing work before offering a fresh start. Show
+what the program recognizes, what it can reuse and what it couldn't check.
+Ask before replacing anything. For example, a reinstalled management tool
+should find the running service without creating a second copy. Ask
+whether to resume managing it.
+
 ## Try both paths
 
 Give one person a release page and a disposable environment. Ask them to
@@ -72,5 +95,9 @@ get a useful result, update, recover and remove the tool. Give another
 person the repository and a small change to test. Watch where each person
 ends up reading instructions meant for the other. Fix the first wrong turn
 and try again.
+
+A returning user can tell you whether an update preserved their work.
+To find out whether a newcomer can get started without help, watch a
+newcomer try. Say which experience you observed and which remains untested.
 
 [Engineering principles](../PRINCIPLES.md) · [Command-line experiences](cli.md)
