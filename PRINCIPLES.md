@@ -24,12 +24,14 @@ interruption. A few lines of dialogue or a rough screen can be enough.
 - What can the software find out, remember or do for them?
 - Which decisions belong to them? Can they see the consequences and
   decline before anything changes?
+- If they make a mistake, how can they put it right?
 - If they stop here, what will they find when they come back?
 
 For example, someone sharing a document chooses a colleague by name.
 The software looks up the account. If two people share that name, show
-what distinguishes them before granting access. After a lost connection,
-show who has access now before offering to send another invitation.
+what distinguishes them before granting access. If the sender picks the
+wrong person, let them revoke access. After a lost connection, show who
+has access now before offering to send another invitation.
 
 Review the sketch while the design is easy to change. Then compare it
 with the actual experience. Where did the person have to look something

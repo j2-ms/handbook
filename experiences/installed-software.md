@@ -84,9 +84,9 @@ explains which agents block removal and which keys and settings remain.
 
 On reinstall, look for existing work before offering a fresh start. Show
 what the program recognizes, what it can reuse and what it couldn't check.
-Ask before replacing anything. For example, reinstalling a management tool
-should find a running service without creating a second copy or taking
-control of the first.
+Ask before replacing anything. For example, a reinstalled management tool
+should find the running service without creating a second copy. Ask
+whether to resume managing it.
 
 ## Try both paths
 
