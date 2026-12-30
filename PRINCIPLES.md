@@ -14,6 +14,18 @@ check that the person still has permission to import the data. Skip the
 rows already imported. Take the person straight to any rows they need
 to fix.
 
+## Take responsibility for the whole experience
+
+Follow the task from the user's starting point through to the result,
+including steps you didn't change. Consider both first use and everyday
+work. What does each prerequisite, interruption or detail help someone
+decide or do? What could the software handle for them?
+
+A test can confirm that an update shows recovery instructions. Try the
+update from the version people already have. If the connection drops
+and the new version won't start, can they still find and use those
+instructions?
+
 ## Design the conversation before you code
 
 Sketch what someone sees and does from the moment they start to the

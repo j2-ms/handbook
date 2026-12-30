@@ -21,10 +21,11 @@ same person.
 Sketch the moment someone might hesitate. Could the step disappear?
 What must the software enforce even if someone skips the interface?
 
-As you implement and review the change, walk through the task, including
-a mistake or an interruption. Show how the result meets all three
-requirements, even when no example here fits. A few lines of terminal
-output or a test of a refused request can make the answer concrete.
+[Review the whole experience](PRINCIPLES.md#take-responsibility-for-the-whole-experience).
+Try the task as you build it, including the mistake and interruption
+you sketched. Show how the result meets all three requirements, even
+when no example here fits. A few lines of terminal output or a test
+of a refused request can make the answer concrete.
 
 Projects can link here from contributor guides or agent instructions.
 Keep specific guarantees, such as access restrictions and compatibility
