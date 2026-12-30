@@ -5,7 +5,9 @@ Apply all three to every engineering decision. If any one falls short,
 the work isn't done.
 
 As you plan, build and review a change, ask what it protects, what work
-it saves people and what they'll be glad you thought of.
+it saves people and what they'll be glad you thought of. When a safeguard
+adds work, keep the protection and let the software handle the parts
+that don't need human judgment.
 
 Consider a background import that stops halfway. Before it resumes,
 check that the person still has permission to import the data. Skip the
@@ -14,7 +16,7 @@ to fix.
 
 ## Use plain language
 
-Our software products follow
+Our software products must follow
 [ISO 24495-1:2023, *Plain language — Part 1: Governing principles and guidelines*](https://www.iso.org/standard/78907.html).
 This applies to labels, prompts, error messages, command help and
 documentation. Start with what matters to the reader. Check that they
@@ -59,8 +61,9 @@ In this editor, deleting a draft is permanent. Ask first.
 > **Keep editing** · **Delete draft**
 
 - **Secure.** Give **Keep editing** initial focus. Closing the dialog
-  keeps the draft. Delete only the version the writer reviewed and only
-  if they still have permission.
+  keeps the draft. Even if a request skips the dialog, the service must
+  check the writer's permission and delete only the exact draft and
+  version they reviewed.
 - **Convenient.** Let the writer decide right there. The editor can send
   the draft ID and version without asking the writer to copy them.
 - **Delightful.** If the writer keeps editing, restore the cursor and
