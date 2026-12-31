@@ -12,8 +12,9 @@ hesitated and how a different design helped. Use fictional data.
 - A first install, update, recovery or removal belongs in
   [installed software](experiences/installed-software.md).
 - Keep specific guarantees, such as access restrictions and compatibility
-  promises, with the project and the tests that protect them. Record
-  dependency versions in the build and test commands in the contributor guide.
+  promises, with the project and the tests that protect them. Pin dependency
+  versions in the project's build files. Put test commands in its contributor
+  guide.
 
 ## Help a project adopt the guidance
 
