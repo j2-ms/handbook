@@ -27,11 +27,10 @@ you sketched. Show how the result meets all three requirements, even
 when no example here fits. A few lines of terminal output or a test
 of a refused request can make the answer concrete.
 
-Projects can link here from contributor guides or agent instructions.
-Keep specific guarantees, such as access restrictions and compatibility
-promises, with the project and the tests that protect them.
+[Adopt the handbook in a project](CONTRIBUTING.md#help-a-project-adopt-the-guidance)
+so contributors and coding agents follow the same guidance.
 
-When you discover a better way, bring back an example. Tell us where
+When you discover a better way, [contribute an example](CONTRIBUTING.md). Tell us where
 someone got stuck, what you changed and how you know it helped.
 When revisiting an example, follow its links and check that the project's
 current guidance still supports the advice.
