@@ -44,6 +44,15 @@ its own line, free of decoration and inserted line breaks. Include the
 chosen target when it's safe to do so. Treat remote data as untrusted
 text, especially in copyable commands.
 
+## Reuse terminal components
+
+For human output in Go and Python CLIs, use the
+[j2-ms CLI components](https://github.com/j2-ms/cli/blob/main/USAGE.md)
+for grouped help, checks, confirmations and next steps. Pin a reviewed
+revision in the product. If a reusable interaction is missing, consider
+extending the library before writing a product-specific renderer.
+Keep decisions, private input and the script interface in the application.
+
 ## Make each choice clear
 
 Name the actual phase before a long wait. When it's time to answer, make
